@@ -16,13 +16,13 @@
 
 <main class="wrap recht">
 <h1>Privacy policy</h1>
-<p class="stand">Last updated: 17 November 2026 · <a href="../datenschutz/">Deutsche Fassung (maßgeblich)</a></p>
+<p class="stand">Last updated: 4 December 2026 · <a href="../datenschutz/">Deutsche Fassung (maßgeblich)</a></p>
 <p>This privacy policy applies to all apps and games by Mythpip Games. Part A applies to all apps, Part B describes for each app which data it processes. This is a translation; the German version is legally binding. Provider and controller: see <a href="../impressum/">Legal notice</a>.</p>
 <h2>Part A – All apps</h2>
 <h3>A1. Controller</h3>
 <p>The controller responsible for data processing is the provider named in the Legal Notice (email: mythpipgames@gmail.com).</p>
 <h3>A2. Principle</h3>
-<p>Our apps require no registration and no user account unless stated otherwise in Part B. Save games, settings and progress are stored only locally on your device; we do not receive them and do not operate our own servers. Uninstalling an app deletes its local data. Exception: if Android backup ("Google One backup") is turned on on your device, Android may back up an app's save game to your Google account and restore it after reinstalling or on a new device, where Part B says so for that app. Google performs this backup for you; we have no access to it. You can turn it off in the Android settings and delete the backup there. We only receive personal data ourselves if you write to us (A6).</p>
+<p>Our apps require no registration and no user account unless stated otherwise in Part B. Save games, settings and progress are stored only locally on your device; we do not receive them and do not operate our own servers. The only exception is the anonymous gameplay statistics: if you have agreed to them in an app, the app sends strictly limited gameplay data to the analytics service Aptabase (A10). Uninstalling an app deletes its local data. Exception: if Android backup ("Google One backup") is turned on on your device, Android may back up an app's save game to your Google account and restore it after reinstalling or on a new device, where Part B says so for that app. Google performs this backup for you; we have no access to it. You can turn it off in the Android settings and delete the backup there. We only receive personal data ourselves if you write to us (A6); the gameplay statistics (A10) contain nothing that would allow us to identify you.</p>
 <h3>A3. Downloading via Google Play</h3>
 <p>When you download an app, Google (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) processes data such as your Google account and device information as an independent controller. We have no influence on this. Google's privacy policy applies: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></p>
 <h3>A4. In-app purchases via Google Play</h3>
@@ -49,15 +49,33 @@
 <h3>A7. Discord</h3>
 <p>Some apps link to our Discord server. Only when you tap the button does Discord or your browser open; the app itself transmits nothing to Discord. Discord itself is responsible for everything that happens on Discord. Discord's privacy policy applies: <a href="https://discord.com/privacy" rel="noopener">https://discord.com/privacy</a> – Discord has its own minimum age (at least 13, depending on the country).</p>
 <h3>A8. Children and teenagers</h3>
-<p>Our apps are not directed at children unless stated otherwise in Part B. We do not knowingly collect personal data from children. In Germany, only persons aged 16 or over can give consent to advertising (A5) themselves (Art. 8 GDPR; other countries partly have other age limits); if you are younger, your parents or guardians decide. Without consent the app only shows limited ads (A5).</p>
+<p>Our apps are not directed at children unless stated otherwise in Part B. We do not knowingly collect personal data from children. In Germany, only persons aged 16 or over can give consent to advertising (A5) themselves (Art. 8 GDPR; other countries partly have other age limits); if you are younger, your parents or guardians decide. Without consent the app only shows limited ads (A5). You can only agree to the anonymous gameplay statistics (A10) after confirming that you are at least 16 years old; if you are younger, they stay off.</p>
 <h3>A9. Your rights</h3>
 <p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object to processing based on legitimate interests (Art. 21). You can withdraw consent at any time (Art. 7(3)).</p>
-<p>We only hold personal data about you if you have written to us (A6). Requests about data processed by Google or Discord are best addressed directly to these providers; you can, however, always contact us as well (contact in the Legal Notice).</p>
+<p>We only hold personal data about you if you have written to us (A6). We cannot link gameplay statistics data to you (A10). Requests about data processed by Google or Discord are best addressed directly to these providers; you can, however, always contact us as well (contact in the Legal Notice).</p>
 <p>You also have the right to lodge a complaint with a data protection supervisory authority, in particular in the country where you live.</p>
-<h3>A10. This website</h3>
+<h3>A10. Anonymous gameplay statistics with Aptabase</h3>
+<p>If Part B says so for an app, it can send anonymous gameplay statistics – but only if you expressly agree. This shows us which heroes are played, how long waves take, how runs end and where new players get stuck, so we can balance the game better. Without your consent the statistics are off: the app then does not connect to the statistics service at all.</p>
+<p><strong>Provider:</strong> Aptabase, operated by Technov Solutions SRL, Bucharest, Romania. Aptabase processes the data on our behalf (processing under Art. 28 GDPR; the data processing agreement is part of Aptabase's terms of service). According to Aptabase, the data is stored exclusively in the EU. Aptabase uses Amazon Web Services EMEA SARL (hosting) and Tinybird Data S.L., Spain (analytics database) as sub-processors. We do not use the statistics for advertising and do not pass them on to third parties. Aptabase's privacy policy: <a href="https://aptabase.com/legal/privacy" rel="noopener">https://aptabase.com/legal/privacy</a></p>
+<p><strong>Data sent:</strong> Only these fixed gameplay events:</p>
+<ul>
+<li>start of a new run: hero played and game mode (normal or nightmare),</li>
+<li>after every fifth wave cleared: hero, game mode, wave and average duration of the last five waves (rounded to 5 seconds),</li>
+<li>end of a run: hero, game mode, wave reached, play time in whole minutes, how the run ended (defeated, gave up, ended via the main menu or saved run discarded), whether the final boss was defeated, and – only if you were defeated or gave up – what defeated you (name of the enemy or enemy ability that dealt the fatal hit),</li>
+<li>ability path chosen (with hero),</li>
+<li>tutorial steps completed.</li>
+</ul>
+<p>Each event also contains the time, a random session ID that is created anew at every app start and is not stored, the operating system (Android), the app version and whether it is a test version. <strong>Not sent:</strong> device ID, advertising ID, your name, device model, language, Android version, location, purchases and your save game.</p>
+<p><strong>IP address:</strong> When sending, Aptabase technically receives your IP address and the identifier of the app request (user agent). Aptabase uses both only briefly in memory to derive the country (or region) and to form a daily ID, and does not store either; only the derived country (or region) is stored with the events. The daily ID is a pseudonymous check value (hash) whose key changes every 24 hours and is deleted after 48 hours at the latest; it cannot be used to link events to a device across several days. Aptabase sets no cookies and uses no device IDs.</p>
+<p><strong>Transmission:</strong> encrypted (HTTPS). The app keeps events not yet sent only in memory (at most 50); if sending fails, they are discarded. On your device the app only stores your choice, not the events.</p>
+<p><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR). Reading the information required for this from your device is also based on your consent (Section 25(1) TDDDG).</p>
+<p><strong>Consent, age and withdrawal:</strong> The app asks in its own window in the main menu – only after the advertising question (A5). You can only choose "Yes" after confirming that you are at least 16 years old (A8); "No" is always possible. If you close the window without answering, the statistics stay off and the question comes once more at the next start; if you close it again without answering, this counts as "No". You can turn the statistics on or off at any time in the app with the "Anonymous gameplay statistics" switch (see Part B for where). Turning it off takes effect immediately: events not yet sent are discarded and the app sends nothing more. Withdrawal applies to the future.</p>
+<p><strong>Retention:</strong> 24 months at most. Aptabase itself keeps analytics data for up to five years; we therefore completely delete an app's statistics at Aptabase no later than 24 months after the app was set up at Aptabase and start again, unless Aptabase stores them for a shorter time anyway.</p>
+<p><strong>Access and erasure:</strong> The statistics contain nothing that would allow us to link them to you, and Aptabase stores no IP address or identifier. We therefore cannot find, provide or individually delete your statistics data (Art. 11 GDPR). If you no longer want to send anything, turn the statistics off.</p>
+<h3>A11. This website</h3>
 <p>This website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit it, GitHub processes technically necessary data – in particular your IP address, date and time of access and information about your browser and operating system – to deliver the site and to fend off attacks; for this GitHub keeps server logs. Legal basis: our legitimate interest in a secure, working website (Art. 6(1)(f) GDPR). GitHub may transfer data to the USA and is certified under the EU-US Data Privacy Framework. GitHub's privacy statement applies: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></p>
 <p>This website sets <strong>no cookies</strong>, uses <strong>no analytics or tracking tools</strong> and loads <strong>no content from other servers</strong> – fonts, images and videos are hosted on the site itself. Links to Discord, TikTok, YouTube, Instagram and Reddit are plain links: only when you click one do you leave this site, and the privacy policy of that provider applies.</p>
-<h3>A11. Changes</h3>
+<h3>A12. Changes</h3>
 <p>We update this privacy policy when new apps are added, an app changes or the law changes. The version published here applies.</p>
 <h2>Part B – The individual apps</h2>
 <h3>B1. Talverune (Android)</h3>
@@ -68,8 +86,9 @@
 <li><strong>Change consent:</strong> In the game under <strong>Settings → Privacy Settings</strong> (shown where consent is required).</li>
 <li><strong>This policy in the game:</strong> <strong>Settings → Privacy &amp; Legal Notice</strong>.</li>
 <li><strong>Purchases:</strong> Yes, one-time purchases via Google Play (A4), e.g. "Remove ads" or additional characters.</li>
+<li><strong>Anonymous gameplay statistics:</strong> Yes, but only with your consent, via Aptabase (A10). Turn them on or off at any time under <strong>Settings → Anonymous gameplay statistics</strong>. Only the Android app sends them; web versions of the game send no statistics.</li>
 <li><strong>Contact:</strong> <strong>Settings → Send Feedback</strong> (A6) and <strong>Join Discord</strong> (A7).</li>
-<li><strong>Internet connection:</strong> Only needed for ads and purchases.</li>
+<li><strong>Internet connection:</strong> Only needed for ads, purchases and – if you have agreed – the gameplay statistics.</li>
 <li><strong>User account, online features:</strong> None.</li>
 </ul>
 </main>
