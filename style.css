@@ -110,3 +110,22 @@ section + section { border-top: 1px solid rgba(240, 201, 106, .15); }
 .recht p, .recht li { color: var(--text); }
 .recht .stand { color: var(--muted); }
 .recht address { font-style: normal; }
+
+/* Presse-Bereich */
+.klein-text { color: var(--muted); font-size: .95rem; }
+.presse-kopf img { width: 120px; height: 120px; margin: 0 auto 16px; border-radius: 24px; }
+.presse-raster { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: start; }
+.fakten { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.fakten dt { color: var(--gold); font-family: "Alegreya Sans SC", sans-serif; letter-spacing: .04em; }
+.fakten dd { margin: 0; }
+.linkliste { padding-left: 1.1em; margin: 0 0 1em; }
+.texte h3 { color: var(--gold); }
+.texte p, .texte li { color: var(--text); }
+.texte ul { margin: 0; padding-left: 1.2em; }
+.presse-bilder { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.presse-bilder a { display: block; text-decoration: none; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.presse-bilder a:hover { border-color: var(--gold); color: var(--gold); }
+.presse-bilder img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.presse-bilder img.quadrat { object-fit: contain; background: var(--bg-2); padding: 12px; }
+.presse-bilder span { display: block; padding: 8px 12px; font-size: .95rem; }
+@media (max-width: 420px) { .fakten { grid-template-columns: 1fr; } .fakten dd { margin-bottom: 6px; } }
